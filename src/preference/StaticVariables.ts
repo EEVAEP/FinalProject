@@ -11,3 +11,7 @@ export const STORAGE_KEYS = {
   USER: 'user',
   INSPECTIONS_PREFIX: 'inspections.',
 } as const;
+
+export const KEYCHAIN_SERVICES = {
+  TOKEN: 'SiteCheckToken',
+} as const;

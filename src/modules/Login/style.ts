@@ -1,0 +1,71 @@
+import { StyleSheet } from 'react-native';
+import { theme } from '../../theme';
+
+const styles = StyleSheet.create({
+  screen: { flex: 1, backgroundColor: theme.colors.background },
+  content: { flexGrow: 1, padding: theme.spacing.screen },
+  top: { marginTop: 64 },
+  logo: {
+    width: 42,
+    height: 42,
+    borderRadius: theme.radius.card,
+    backgroundColor: theme.colors.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: theme.spacing.card,
+  },
+  title: { fontSize: theme.fontSizes.name, fontWeight: '700', color: theme.colors.text },
+  subtitle: { fontSize: theme.fontSizes.greeting, color: theme.colors.mutedText, marginTop: theme.spacing.card },
+  form: { marginTop: 40 },
+  alert: {
+    backgroundColor: theme.colors.errorBackground,
+    borderColor: theme.colors.error,
+    borderWidth: 1,
+    borderRadius: theme.radius.card,
+    padding: theme.spacing.card,
+    marginBottom: theme.spacing.screen,
+  },
+  alertText: { color: theme.colors.error, fontSize: theme.fontSizes.body },
+  field: { marginBottom: theme.spacing.screen },
+  label: { color: theme.colors.text, fontSize: theme.fontSizes.small, fontWeight: '700', marginBottom: theme.spacing.small },
+  input: {
+    height: theme.sizes.buttonHeight,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+    borderRadius: theme.radius.card,
+    backgroundColor: theme.colors.card,
+    paddingHorizontal: theme.spacing.card,
+    color: theme.colors.text,
+    fontSize: theme.fontSizes.body,
+  },
+  inputError: { borderColor: theme.colors.error },
+  passwordRow: { justifyContent: 'center' },
+  passwordInput: { paddingRight: 52 },
+  eye: {
+    position: 'absolute',
+    right: 0,
+    width: theme.sizes.buttonHeight,
+    height: theme.sizes.buttonHeight,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  fieldError: { color: theme.colors.error, fontSize: theme.fontSizes.small, marginTop: theme.spacing.small },
+  button: {
+    height: theme.sizes.buttonHeight,
+    borderRadius: theme.radius.card,
+    backgroundColor: theme.colors.primary,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  buttonDisabled: { opacity: theme.opacity.buttonPressed },
+  buttonText: { color: theme.colors.card, fontSize: theme.fontSizes.button, fontWeight: '700' },
+  hint: {
+    color: theme.colors.mutedText,
+    fontSize: theme.fontSizes.small,
+    textAlign: 'center',
+    marginTop: 'auto',
+    paddingTop: theme.spacing.section,
+  },
+});
+
+export default styles;
