@@ -1,0 +1,13 @@
+export const ROUTES = {
+  LOGIN: 'Login',
+  HOME_TAB: 'HomeTab',
+  INSPECTIONS_TAB: 'InspectionsTab',
+  PROFILE_TAB: 'ProfileTab',
+  INSPECTION_LIST: 'InspectionList',
+  CHECKLIST_FORM: 'ChecklistForm',
+} as const;
+
+export const STORAGE_KEYS = {
+  USER: 'user',
+  INSPECTIONS_PREFIX: 'inspections.',
+} as const;
