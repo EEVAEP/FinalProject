@@ -104,7 +104,6 @@ const Login = () => {
               {isSubmitting ? <ActivityIndicator color={theme.colors.card} /> : <Text style={styles.buttonText}>Log in</Text>}
             </Pressable>
           </View>
-          <Text style={styles.hint}>Practice users: dummyjson.com/users, for example emilys / emilyspass.</Text>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>
