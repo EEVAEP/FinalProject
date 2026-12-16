@@ -1,5 +1,6 @@
 export const ROUTES = {
   LOGIN: 'Login',
+  MAIN_TABS: 'MainTabs',
   HOME_TAB: 'HomeTab',
   INSPECTIONS_TAB: 'InspectionsTab',
   PROFILE_TAB: 'ProfileTab',

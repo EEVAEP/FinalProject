@@ -14,6 +14,7 @@ export const theme = {
     bluePill: '#DBEAFE',
     error: '#B91C1C',
     errorBackground: '#FEE2E2',
+    modalOverlay: '#00000099',
   },
   fontSizes: {
     name: 22,
@@ -39,6 +40,8 @@ export const theme = {
   },
   sizes: {
     avatar: 40,
+    profileAvatar: 48,
+    emptyIcon: 68,
     listIcon: 36,
     bannerHeight: 140,
     buttonHeight: 48,

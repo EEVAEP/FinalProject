@@ -3,11 +3,11 @@ import { Ionicons } from '@react-native-vector-icons/ionicons/static';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
-import Home from '../../modules/Home';
 import Login from '../../modules/Login';
 import { ROUTES } from '../../preference/StaticVariables';
 import { theme } from '../../theme';
 import { useAuth } from '../Context/AuthContext';
+import TabStack from './TabStack';
 import type { RootStackParamList } from './types';
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -29,7 +29,7 @@ const Navigation = () => {
     <NavigationContainer>
       <Stack.Navigator screenOptions={{ headerShown: false }}>
         {user ? (
-          <Stack.Screen name={ROUTES.HOME_TAB} component={Home} />
+          <Stack.Screen name={ROUTES.MAIN_TABS} component={TabStack} />
         ) : (
           <Stack.Screen name={ROUTES.LOGIN} component={Login} />
         )}
