@@ -15,4 +15,5 @@ export const STORAGE_KEYS = {
 
 export const KEYCHAIN_SERVICES = {
   TOKEN: 'SiteCheckToken',
+  APP_NAME : 'SiteCheck',
 } as const;
