@@ -1,4 +1,5 @@
 import { ROUTES } from '../../preference/StaticVariables';
+import type { FormMode } from '../../types/Inspection';
 
 export type RootStackParamList = {
   [ROUTES.LOGIN]: undefined;
@@ -13,4 +14,5 @@ export type MainTabParamList = {
 
 export type InspectionsStackParamList = {
   [ROUTES.INSPECTION_LIST]: undefined;
+  [ROUTES.CHECKLIST_FORM]: { mode: FormMode; id?: string };
 };

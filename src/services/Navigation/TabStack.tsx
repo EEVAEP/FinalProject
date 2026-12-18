@@ -1,5 +1,6 @@
 import React from 'react';
 import { Ionicons } from '@react-native-vector-icons/ionicons/static';
+import { getFocusedRouteNameFromRoute } from '@react-navigation/native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import Home from '../../modules/Home';
 import Profile from '../../modules/Profile';
@@ -37,10 +38,13 @@ const TabStack = () => (
     <Tab.Screen
       name={ROUTES.INSPECTIONS_TAB}
       component={InspectionsStack}
-      options={{
+      options={({ route }) => ({
         title: 'Inspections',
         tabBarIcon: inspectionsIcon,
-      }}
+        tabBarStyle: getFocusedRouteNameFromRoute(route) === ROUTES.CHECKLIST_FORM
+          ? { display: 'none' }
+          : { backgroundColor: theme.colors.card, borderTopColor: theme.colors.border },
+      })}
     />
     <Tab.Screen
       name={ROUTES.PROFILE_TAB}
